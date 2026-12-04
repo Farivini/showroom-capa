@@ -1,13 +1,6 @@
-# CAPA / STUDIO
+# FORJA / Galeria de Capas
 
-Showroom conceito da Fariv. Uma cena interativa para gravar um Reel: três capas, quatro cores, três estampas e modo de gravação de 12 segundos em loop. Sem checkout, backend ou analytics.
+Loja conceito para gravação em formato vertical, sem pagamento, backend ou rastreamento. Galeria de cinco capas, cinco recortes de iPhone e personalizações em camadas (cor, sticker, texto, foto e desenho). Fotos ficam apenas na sessão do navegador.
 
-```sh
-npm ci
-npm run dev
-npm run build
-```
+`npm run build` gera `dist/`. Para prévia local, `python -m http.server 8080`. `?reel=1` abre o Reel.
 
-Use toque, arraste horizontal ou setas. “Modo Reel” esconde os controles, toca a sequência e restaura a personalização ao sair. Também abre direto com `?reel=1`. Escape sai do modo no teclado. Use o gravador de tela do aparelho; o site não grava nem exporta vídeo.
-
-Vercel: preset Vite, `npm run build`, saída `dist`. Usar Preview para revisão, sem promover para Production. O desenho é um SVG original com animações GSAP, sem imagens ou 3D externo.
