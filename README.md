@@ -1,13 +1,8 @@
-# CAPA / STUDIO
+# FORJA® / Case Lab
 
-Showroom conceito da Fariv. Uma cena interativa para gravar um Reel: três capas, quatro cores, três estampas e modo de gravação de 12 segundos em loop. Sem checkout, backend ou analytics.
+V1: comercial interativo para gravar em 9:16. Três cores, três estampas, transição por varredura e modo Reel de 12 segundos. Sem backend, checkout ou rastreamento.
 
-```sh
-npm ci
-npm run dev
-npm run build
-```
+## Rodar localmente
 
-Use toque, arraste horizontal ou setas. “Modo Reel” esconde os controles, toca a sequência e restaura a personalização ao sair. Também abre direto com `?reel=1`. Escape sai do modo no teclado. Use o gravador de tela do aparelho; o site não grava nem exporta vídeo.
+Na raiz, rode `python -m http.server 8080` e abra `http://localhost:8080`. A Vercel serve os arquivos estáticos diretamente. `?reel=1` abre direto no modo de gravação. O produto é uma renderização conceitual.
 
-Vercel: preset Vite, `npm run build`, saída `dist`. Usar Preview para revisão, sem promover para Production. O desenho é um SVG original com animações GSAP, sem imagens ou 3D externo.
