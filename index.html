@@ -1,25 +1,27 @@
 <!doctype html>
-<html lang="pt-BR">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#ecebe6"><title>CAPA / STUDIO · Configurador</title></head>
-<body>
-<main class="app" id="app" data-tone="ink">
-  <header class="top"><a class="wordmark" href="./" aria-label="Capa Studio, início"><svg viewBox="0 0 30 30" width="30" height="30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="currentColor"/><path d="M19 10a6.4 6.4 0 1 0 0 10M19 10l-2.2 2.3M19 20l-2.2-2.3" fill="none" stroke="#eeeae5" stroke-width="2" stroke-linecap="round"/></svg><span>CAPA<span class="slash">/</span>STUDIO</span></a><button class="reel-button" id="reel" type="button"><span aria-hidden="true"></span> Modo Reel</button></header>
-  <section class="showcase" aria-label="Prévia da capinha">
-    <div class="hero-copy"><div class="eyebrow"><i></i> ESTÚDIO DE PERSONALIZAÇÃO</div><h1>Do seu jeito<span>.</span></h1><p>Uma capa. A sua assinatura.</p></div>
-    <div class="stage" id="stage" aria-label="Carrossel de capas. Use as setas ou arraste para os lados." tabindex="0">
-      <div class="grid" aria-hidden="true"></div><span class="stage-label left" aria-hidden="true">FIG. 01 <b></b> BACK VIEW</span><span class="stage-label right" aria-hidden="true">STUDIO SERIES</span>
-      <div class="floor" aria-hidden="true"></div><div class="track" id="track"></div>
-      <div class="nav" id="navigation"><button id="prev" type="button" aria-label="Capa anterior">←</button><span id="position"></span><button id="next" type="button" aria-label="Próxima capa">→</button></div>
-    </div>
-    <div class="caption"><span class="eyebrow">CAPA PARA IPHONE <b>•</b> PRO SERIES</span><strong id="case-label"></strong></div>
-  </section>
-  <section class="controls" id="controls" aria-label="Personalizar capa">
-    <fieldset><legend><span>01</span> Cor</legend><div class="swatches" id="colors"></div></fieldset>
-    <fieldset><legend><span>02</span> Estampa</legend><div class="prints" id="prints"></div></fieldset>
-  </section>
-  <footer>ESTUDO DE INTERAÇÃO <span>01 / 01</span> CONCEITO FARIV</footer>
-  <section id="end-card" class="end-card" aria-hidden="true"><span>CAPA / STUDIO</span><strong>Do seu<br>jeito<span>.</span></strong><small>UM CONCEITO FARIV</small></section>
-  <p class="visually-hidden" aria-live="polite" id="announce"></p>
-</main>
-<script type="module" src="/src.js"></script>
-</body></html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#faf9f6"><title>FORJA / Galeria de Capas</title>
+<link rel="stylesheet" href="/gallery.css"><script src="/gallery.js" defer></script>
+</head><body>
+<main id="app">
+<header class="head"><div class="dock"><a href="/" class="wordmark" aria-label="Forja, início">FORJA<span>®</span></a><i></i><button id="play" type="button"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m5 3 8 5-8 5z"/></svg> Reel</button></div></header>
+<section class="collection" aria-labelledby="gallery-title">
+  <div class="heading"><p>COLEÇÃO 01 / FEITA PRA SER SUA</p><h1 id="gallery-title">Capas em destaque</h1></div>
+  <div class="stage" id="stage" tabindex="0" aria-label="Vitrine de capinhas. Arraste para o lado ou use as setas.">
+    <div class="air" id="air" aria-hidden="true"></div><div id="track" class="track"></div>
+  </div>
+  <div class="details">
+    <div class="browse"><button type="button" id="prev" aria-label="Capa anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button><span id="position"></span><button type="button" id="next" aria-label="Próxima capa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button></div>
+    <div class="meta"><p id="product" aria-live="polite"></p><label><span>Seu iPhone</span><select id="iphone" aria-label="Seu iPhone"></select></label></div>
+    <button type="button" class="customize" id="customize" aria-controls="studio" aria-expanded="false"><span>Personalizar</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M7 5h12v12"/></svg></button>
+  </div>
+</section>
+<section id="studio" class="studio" aria-label="Personalizar capa" hidden><div class="studio-inner">
+  <div class="studio-top"><span class="micro">FORJA / ESTÚDIO</span><button type="button" id="close" aria-label="Fechar personalização">×</button></div>
+  <div class="tabs" id="tabs" aria-label="Ferramentas de personalização"></div>
+  <div id="tools" class="tools"></div>
+  <p class="status" role="status" id="status"></p>
+</div></section>
+<footer class="foot">FORJA® / LOJA CONCEITO <span>DEMONSTRAÇÃO FARIV</span></footer>
+<dialog class="reel-modal" id="film" aria-label="Modo Reel"><button type="button" id="stop" aria-label="Fechar Reel">×</button><div class="film-brand">FORJA®</div><div id="film-art"></div><div class="film-copy"><span>COLEÇÃO 01 / CAPAS</span><strong id="film-title"></strong></div><div class="timeline" id="timeline"></div></dialog>
+</main></body></html>
